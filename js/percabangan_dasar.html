@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // const nama = "Lamira";
+        // const sapa = `hai, namaku ${nama}`;
+        // console.info(sapa);
+        // console.log(sapa);
+
+        // const a = parseInt("1");
+        // const b = 1;
+        // const jml = a + b;
+        // console.log(jml);//11
+
+        const nama = prompt("masukkan nama kamu");
+        alert(`halo, ${nama}`);
+
+        let tahun = prompt("Sekarang tahun berapa ya?");
+
+        if (tahun < 2026) {
+            alert('Terlalu dini');
+        } else if (tahun > 2026) {
+            alert('Kamu datang dari masa depan?');
+        } else {
+            alert('Tepat sekali!');
+        }
+
+        // Nomor 1
+        // const a = 3;
+        // const nilai = parseInt(prompt("masukkan nilai: "));
+        // if (nilai % 2 == 1) {
+        //     alert("ganjil");
+        // } else{
+        //     alert("genap");
+        // }
+
+        // Nomor 2
+        // const a = 0;
+        // const nilai = parseInt(prompt("masukkan nilai: "));
+        // if (nilai >= 0) {
+        //     alert("positif");
+        // } else{
+        //     alert("negatif");
+        // }
+        
+        // Nomer 3
+        const x = parseInt(prompt("masukkan bilangan x: "));
+        const y = parseInt(prompt("masukkan bilangan y: "));
+
+        if (x > y) {
+            alert("x lebih besar dari y");
+        } else if (x < y) {
+            alert("x lebih kecil dari y");
+        } else {
+            alert("x sama dengan y");
+        }
+
+        // Nomor 4
+        const a = parseInt(prompt("Masukkan bilangan a: "));
+        const b = parseInt(prompt("Masukkan bilangan b: "));
+
+        if (a >= b && a > 0 && b > 0) {
+            if (a % b == 0) {
+                alert("a merupakan kelipatan b");
+        } else {
+                alert("a bukan kelipatan b");
+        }
+        } else {
+                alert("Input tidak memenuhi syarat");
+        }
+
+        // Nomer 5
+        const no_hari = parseInt(prompt("masukkan nomor hari (1-7): "));
+
+        if (no_hari == 1) {
+            alert("Minggu");
+        } else if (no_hari == 2) {
+            alert("Senin");
+        } else if (no_hari == 3) {
+            alert("Selasa");
+        } else if (no_hari == 4) {
+            alert("Rabu");
+        } else if (no_hari == 5) {
+            alert("Kamis");
+        } else if (no_hari == 6) {
+            alert("Jumat");
+        } else if (no_hari == 7) {
+            alert("Sabtu");
+        } else {
+            alert("Nomor hari tidak valid!");
+        }
+
+        // menengah nomor 1
+        // const x = parseInt(prompt(`masukkan nilai: `));
+        // const y = parseInt(prompt(`masukkan nilai: `));
+
+        // if (x > y) {
+        //     alert(`${x}`);
+        // } else {
+        //      alert(`${y}`);
+        // }
+
+        // menengah nomor 2
+        // const a = parseInt(prompt("masukkan nilai a: "));
+        // const b = parseInt(prompt("masukkan nilai a: "));
+        // const c = parseInt(prompt("masukkan nilai a: "));
+        // const D = b ** 2 - (4 * a * c);
+        // if (D > 0) {
+        //     alert("berbeda");
+        // } else if (D == 0) {
+        //     alert("sama");
+        // } else if (D < 0) {
+        //     alert("imajiner");
+        // } else {
+        //     alert("lainnya");
+        // }
+
+        // menengah nomor 3
+        // let uts = Number(prompt("masukkan nilai UTS"));
+        // let uas = Number(prompt("masukkan nilai UAS"));
+        // let tugas = Number(prompt("masukkan nilai TUGAS"));
+
+        // let na = (uts * 0.35) + (uas * 0.45) + (tugas * 0.20);
+        // let hasil;
+
+        // if (na >= 80 && <= 100) {
+        //     hasil = "A"
+        // } else if (na >= 70 && < 80) {
+        //     hasil = "B"
+        // } else if (na >= 50 && < 70) {
+        //     hasil = "C"
+        // } else if (na >= 40 && < 50) {
+        //     hasil = "D"
+        // } else if (na < 40) {
+        //     hasil = "E"
+        // }
+        
+        // menengah nomor 4
+        // menengah nomor 5
+    </script>
+</body>
+
+</html>
