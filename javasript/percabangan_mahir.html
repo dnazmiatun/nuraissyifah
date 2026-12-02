@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahir - Percabangan</title>
+</head>
+
+<body>
+    <script>
+        // Fungsi bantu untuk nomor 7
+        function satuan(n) {
+            if (n == 1) {
+                return "SATU";
+            } else if (n == 2) {
+                return "DUA";
+            } else if (n == 3) {
+                return "TIGA";
+            } else if (n == 4) {
+                return "EMPAT";
+            } else if (n == 5) {
+                return "LIMA";
+            } else if (n == 6) {
+                return "ENAM";
+            } else if (n == 7) {
+                return "TUJUH";
+            } else if (n == 8) {
+                return "DELAPAN";
+            } else if (n == 9) {
+                return "SEMBILAN";
+            } else {
+                return "";
+            }
+        }
+
+        // Mahir nomor 1
+        {
+            const masuk = parseInt(prompt("Nomor 1 - masukkan jam masuk (1-12): "));
+            const keluar = parseInt(prompt("Nomor 1 - masukkan jam keluar (1-12): "));
+            let lama;
+
+            if (keluar > masuk) {
+                lama = keluar - masuk;
+            } else {
+                lama = keluar + 12 - masuk;
+            }
+            alert(`Lama Bekerja ${lama} Jam`);
+        }
+
+        // Mahir nomor 2
+        {
+            const masuk = parseInt(prompt("Nomor 2 - masukkan jam masuk (1-12): "));
+            const keluar = parseInt(prompt("Nomor 2 - masukkan jam keluar (1-12): "));
+            let lama;
+            let tarif;
+
+            if (keluar > masuk) {
+                lama = keluar - masuk;
+            } else {
+                lama = keluar + 12 - masuk;
+            }
+
+            if (lama <= 2) {
+                tarif = 1500;
+            } else {
+                tarif = 1500 + (lama - 2) * 1000;
+            }
+            alert(`Lama Parkir ${lama} Jam, Tarif Parkir Rp ${tarif}`);
+        }
+
+        // Mahir nomor 3
+        {
+            const jam1 = parseInt(prompt("Nomor 3 - masukkan jam mulai: "));
+            const menit1 = parseInt(prompt("Nomor 3 - masukkan menit mulai: "));
+            const jam2 = parseInt(prompt("Nomor 3 - masukkan jam keluar: "));
+            const menit2 = parseInt(prompt("Nomor 3 - masukkan menit keluar: "));
+
+            const mulai = jam1 * 60 + menit1;
+            const selesai = jam2 * 60 + menit2;
+            let lama;
+
+            if (selesai >= mulai) {
+                lama = selesai - mulai;
+            } else {
+                lama = selesai + 12 * 60 - mulai;
+            }
+            alert(`Lama ${lama} menit = ${Math.floor(lama / 60)} jam ${lama % 60} menit`);
+        }
+
+        // Mahir nomor 4
+        {
+            let jam = parseInt(prompt("Nomor 4 - masukkan jam: "));
+            let menit = parseInt(prompt("Nomor 4 - masukkan menit: "));
+
+            menit = menit + 1;
+            if (menit == 60) {
+                menit = 0;
+                jam = jam + 1;
+            }
+            alert(`Hasil setelah dinaikkan 1 menit: ${jam} ${menit}`);
+        }
+
+        // Mahir nomor 5
+        {
+            const peserta = parseInt(prompt("Nomor 5 - masukkan jumlah peserta: "));
+            let mobil = Math.floor(peserta / 7);
+
+            if (peserta % 7 > 0) {
+                mobil = mobil + 1;
+            }
+            alert(`Jumlah mobil yang disediakan: ${mobil}`);
+        }
+
+        // Mahir nomor 6
+        {
+            const n = parseInt(prompt("Nomor 6 - masukkan N hari yang akan datang: "));
+            const sisa = n % 7;
+
+            if (sisa == 0) {
+                alert("SENIN");
+            } else if (sisa == 1) {
+                alert("SELASA");
+            } else if (sisa == 2) {
+                alert("RABU");
+            } else if (sisa == 3) {
+                alert("KAMIS");
+            } else if (sisa == 4) {
+                alert("JUMAT");
+            } else if (sisa == 5) {
+                alert("SABTU");
+            } else {
+                alert("MINGGU");
+            }
+        }
+
+        // Mahir nomor 7
+        {
+            const n = parseInt(prompt("Nomor 7 - masukkan bilangan (1-99): "));
+            let kalimat;
+
+            if (n < 1 || n > 99) {
+                kalimat = "Bilangan di luar 1-99";
+            } else if (n < 10) {
+                kalimat = satuan(n);
+            } else if (n == 10) {
+                kalimat = "SEPULUH";
+            } else if (n == 11) {
+                kalimat = "SEBELAS";
+            } else if (n < 20) {
+                kalimat = satuan(n % 10) + " BELAS";
+            } else {
+                kalimat = satuan(Math.floor(n / 10)) + " PULUH";
+                if (n % 10 > 0) {
+                    kalimat = kalimat + " " + satuan(n % 10);
+                }
+            }
+            alert(kalimat);
+        }
+    </script>
+</body>
+
+</html>
